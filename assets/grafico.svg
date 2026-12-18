@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="222" viewBox="0 0 900 222">
+<rect width="900" height="222" fill="#0a0e14"/>
+<text x="36" y="48" font-family="sans-serif" font-size="26" font-weight="bold" fill="#f2f6fa">ARA 1556 — Petition Builder</text>
+<text x="36" y="102" font-family="sans-serif" font-size="16" fill="#dbe7f0">Street stalls</text>
+<rect x="330" y="84" width="380" height="20" rx="10" fill="#ffffff22"/>
+<rect x="330" y="84" width="112" height="20" rx="10" fill="#f472b6"/>
+<text x="725" y="102" font-family="sans-serif" font-size="15" fill="#a8b6c4">1240 signatures · 85/day</text>
+<text x="36" y="146" font-family="sans-serif" font-size="16" fill="#dbe7f0">Online form</text>
+<rect x="330" y="128" width="380" height="20" rx="10" fill="#ffffff22"/>
+<rect x="330" y="128" width="209" height="20" rx="10" fill="#f472b6"/>
+<text x="725" y="146" font-family="sans-serif" font-size="15" fill="#a8b6c4">2310 signatures · 160/da</text>
+<text x="36" y="190" font-family="sans-serif" font-size="16" fill="#dbe7f0">Campus</text>
+<rect x="330" y="172" width="380" height="20" rx="10" fill="#ffffff22"/>
+<rect x="330" y="172" width="58" height="20" rx="10" fill="#f472b6"/>
+<text x="725" y="190" font-family="sans-serif" font-size="15" fill="#a8b6c4">640 signatures · 45/day </text>
+</svg>
