@@ -1,0 +1,21 @@
+{
+  "goal": 5000,
+  "days_left": 20,
+  "channels": [
+    {
+      "name": "Street stalls",
+      "signatures": 1240,
+      "daily_rate": 85
+    },
+    {
+      "name": "Online form",
+      "signatures": 2310,
+      "daily_rate": 160
+    },
+    {
+      "name": "Campus",
+      "signatures": 640,
+      "daily_rate": 45
+    }
+  ]
+}
